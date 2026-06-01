@@ -1,0 +1,200 @@
+[
+  {
+    "viewport": {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "fps": 61,
+    "data": {
+      "sectionHeading": "A dish that follows your presence.",
+      "card": {
+        "width": 350,
+        "height": 520,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "zIndex": "auto",
+        "position": "relative",
+        "overflow": "hidden"
+      },
+      "images": [
+        {
+          "tag": "img",
+          "text": "",
+          "className": "absolute inset-0 object-cover opacity-80",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.8",
+          "zIndex": "auto",
+          "position": "absolute",
+          "overflow": "clip",
+          "pointerEvents": "auto",
+          "mixBlendMode": "normal",
+          "width": 348,
+          "height": 281,
+          "visible": true
+        }
+      ],
+      "videos": [],
+      "meaningfulText": [
+        "TruffleGoldCaviarCaviar Moon GardenVisible local dish media",
+        "TruffleGoldCaviarCaviar Moon GardenVisible local dish media",
+        "Truffle",
+        "Gold",
+        "Caviar",
+        "Caviar Moon GardenVisible local dish media",
+        "Caviar Moon Garden",
+        "Visible local dish media",
+        "Signature Dish Theatre",
+        "ResponsiveLow GPUDynamic light",
+        "Responsive",
+        "Low GPU"
+      ],
+      "elementCount": 20,
+      "brokenImages": 0,
+      "invisibleImages": 0,
+      "hiddenVideos": 0,
+      "blackOrEmptyLikely": false
+    }
+  },
+  {
+    "viewport": {
+      "name": "tablet",
+      "width": 1024,
+      "height": 768
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "fps": 60.5,
+    "data": {
+      "sectionHeading": "A dish that follows your presence.",
+      "card": {
+        "width": 480,
+        "height": 680,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "zIndex": "auto",
+        "position": "relative",
+        "overflow": "hidden"
+      },
+      "images": [
+        {
+          "tag": "img",
+          "text": "",
+          "className": "absolute inset-0 object-cover opacity-80",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.8",
+          "zIndex": "auto",
+          "position": "absolute",
+          "overflow": "clip",
+          "pointerEvents": "auto",
+          "mixBlendMode": "normal",
+          "width": 478,
+          "height": 448,
+          "visible": true
+        }
+      ],
+      "videos": [],
+      "meaningfulText": [
+        "TruffleGoldCaviarCaviar Moon GardenVisible local dish media",
+        "TruffleGoldCaviarCaviar Moon GardenVisible local dish media",
+        "Truffle",
+        "Gold",
+        "Caviar",
+        "Caviar Moon GardenVisible local dish media",
+        "Caviar Moon Garden",
+        "Visible local dish media",
+        "Signature Dish Theatre",
+        "ResponsiveLow GPUDynamic light",
+        "Responsive",
+        "Low GPU"
+      ],
+      "elementCount": 20,
+      "brokenImages": 0,
+      "invisibleImages": 0,
+      "hiddenVideos": 0,
+      "blackOrEmptyLikely": false
+    }
+  },
+  {
+    "viewport": {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "fps": 61,
+    "data": {
+      "sectionHeading": "A dish that follows your presence.",
+      "card": {
+        "width": 708,
+        "height": 680,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "zIndex": "auto",
+        "position": "relative",
+        "overflow": "hidden"
+      },
+      "images": [
+        {
+          "tag": "img",
+          "text": "",
+          "className": "absolute inset-0 object-cover opacity-80",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.8",
+          "zIndex": "auto",
+          "position": "absolute",
+          "overflow": "clip",
+          "pointerEvents": "auto",
+          "mixBlendMode": "normal",
+          "width": 706,
+          "height": 448,
+          "visible": true
+        }
+      ],
+      "videos": [],
+      "meaningfulText": [
+        "TruffleGoldCaviarCaviar Moon GardenVisible local dish media",
+        "TruffleGoldCaviarCaviar Moon GardenVisible local dish media",
+        "Truffle",
+        "Gold",
+        "Caviar",
+        "Caviar Moon GardenVisible local dish media",
+        "Caviar Moon Garden",
+        "Visible local dish media",
+        "Signature Dish Theatre",
+        "ResponsiveLow GPUDynamic light",
+        "Responsive",
+        "Low GPU"
+      ],
+      "elementCount": 20,
+      "brokenImages": 0,
+      "invisibleImages": 0,
+      "hiddenVideos": 0,
+      "blackOrEmptyLikely": false
+    }
+  }
+]

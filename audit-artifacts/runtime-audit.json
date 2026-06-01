@@ -1,0 +1,3542 @@
+[
+  {
+    "viewport": {
+      "width": 320,
+      "height": 760,
+      "name": "mobile-320"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "bodyHeight": 24257,
+      "resourceCount": 13,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 23.200000017881393
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        57,
+        57
+      ],
+      "averageFps": 57,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 320,
+          "height": 1172
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/hero.mp4",
+          "poster": "http://localhost:3007/images/exterior.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 320,
+          "height": 1172
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 278,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 278,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 279,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 278,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 278,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 278,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 278,
+          "height": 230
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": false,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 238,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 238,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 238,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 238,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 278,
+          "height": 620
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 212,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 278,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 278,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 278,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 278,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 278,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 278,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 389,
+          "height": 540
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 320,
+          "height": 1172
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 320,
+          "height": 1445
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 320,
+          "height": 7768
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 320,
+          "height": 1612
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 320,
+          "height": 3340
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 320,
+          "height": 1914
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 320,
+          "height": 3544
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 320,
+          "height": 1499
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 320,
+          "height": 1965
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 375,
+      "height": 812,
+      "name": "mobile-375"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "bodyHeight": 22944,
+      "resourceCount": 17,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 19
+        },
+        {
+          "name": "http://localhost:3007/videos/hero.mp4",
+          "transferSize": 1128675,
+          "decodedBodySize": 1128375,
+          "duration": 23.5
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        57,
+        57
+      ],
+      "averageFps": 57,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 375,
+          "height": 1156
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/hero.mp4",
+          "poster": "http://localhost:3007/images/exterior.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 375,
+          "height": 1156
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 333,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 333,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 333,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 333,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 333,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 333,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 333,
+          "height": 270
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 293,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 293,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 293,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 293,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 333,
+          "height": 620
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 267,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 333,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 333,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 333,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 333,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 333,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 333,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 389,
+          "height": 540
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/experience.mp4",
+          "poster": "http://localhost:3007/images/dining.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 389,
+          "height": 540
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 375,
+          "height": 1156
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 375,
+          "height": 1341
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 375,
+          "height": 7175
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 375,
+          "height": 1548
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 375,
+          "height": 3096
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 375,
+          "height": 1774
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 375,
+          "height": 3544
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 375,
+          "height": 1347
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 375,
+          "height": 1965
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "name": "mobile-390"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyHeight": 22818,
+      "resourceCount": 17,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 30.400000005960464
+        },
+        {
+          "name": "http://localhost:3007/videos/hero.mp4",
+          "transferSize": 1128675,
+          "decodedBodySize": 1128375,
+          "duration": 14.799999982118607
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        58,
+        57
+      ],
+      "averageFps": 57.5,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 390,
+          "height": 1156
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/hero.mp4",
+          "poster": "http://localhost:3007/images/exterior.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 390,
+          "height": 1156
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 348,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 348,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 348,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 348,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 348,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 348,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 348,
+          "height": 281
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 308,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 308,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 308,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 308,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 348,
+          "height": 620
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 282,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 348,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 348,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 348,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 348,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 348,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 348,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 389,
+          "height": 540
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/experience.mp4",
+          "poster": "http://localhost:3007/images/dining.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 389,
+          "height": 540
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 390,
+          "height": 1156
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 390,
+          "height": 1311
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 390,
+          "height": 7111
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 390,
+          "height": 1548
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 390,
+          "height": 3064
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 390,
+          "height": 1774
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 390,
+          "height": 3544
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 390,
+          "height": 1347
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 390,
+          "height": 1965
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 414,
+      "height": 896,
+      "name": "mobile-414"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "bodyHeight": 22347,
+      "resourceCount": 17,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 54.5
+        },
+        {
+          "name": "http://localhost:3007/videos/hero.mp4",
+          "transferSize": 1128675,
+          "decodedBodySize": 1128375,
+          "duration": 10.900000005960464
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        58,
+        57
+      ],
+      "averageFps": 57.5,
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 414,
+          "height": 1109
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/hero.mp4",
+          "poster": "http://localhost:3007/images/exterior.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 414,
+          "height": 1109
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 372,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 372,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 372,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 372,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 372,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 372,
+          "height": 420
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 372,
+          "height": 298
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 332,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 332,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 332,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 332,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 372,
+          "height": 620
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 306,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 372,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 372,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 372,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 372,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 372,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 372,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 389,
+          "height": 540
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/experience.mp4",
+          "poster": "http://localhost:3007/images/dining.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 389,
+          "height": 540
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 414,
+          "height": 1109
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 414,
+          "height": 1223
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 414,
+          "height": 6983
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 414,
+          "height": 1428
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 414,
+          "height": 3064
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 414,
+          "height": 1742
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 414,
+          "height": 3512
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 414,
+          "height": 1323
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 414,
+          "height": 1965
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 768,
+      "height": 1024,
+      "name": "tablet-768"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "bodyHeight": 18820,
+      "resourceCount": 17,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 32.19999998807907
+        },
+        {
+          "name": "http://localhost:3007/videos/hero.mp4",
+          "transferSize": 1128675,
+          "decodedBodySize": 1128375,
+          "duration": 31.599999994039536
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        57,
+        56
+      ],
+      "averageFps": 56.5,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 768,
+          "height": 1024
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/hero.mp4",
+          "poster": "http://localhost:3007/images/exterior.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 768,
+          "height": 1024
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 795,
+          "height": 476
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 795,
+          "height": 476
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 795,
+          "height": 476
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 795,
+          "height": 476
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 795,
+          "height": 476
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 795,
+          "height": 476
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 702,
+          "height": 448
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 300,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 300,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 300,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 300,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 702,
+          "height": 620
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 446,
+          "height": 190
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/chef.mp4",
+          "poster": "http://localhost:3007/images/chef.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 446,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 340,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 340,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 340,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 340,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 340,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 340,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 702,
+          "height": 540
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/experience.mp4",
+          "poster": "http://localhost:3007/images/dining.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 702,
+          "height": 540
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 768,
+          "height": 1024
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 768,
+          "height": 845
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 768,
+          "height": 6837
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 768,
+          "height": 1728
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 768,
+          "height": 1836
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 768,
+          "height": 1578
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 768,
+          "height": 2130
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 768,
+          "height": 1195
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 768,
+          "height": 1648
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 1024,
+      "height": 768,
+      "name": "tablet-1024"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "bodyHeight": 15843,
+      "resourceCount": 17,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 17.099999994039536
+        },
+        {
+          "name": "http://localhost:3007/videos/hero.mp4",
+          "transferSize": 1128675,
+          "decodedBodySize": 1128375,
+          "duration": 18.900000005960464
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        57,
+        56
+      ],
+      "averageFps": 56.5,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 1024,
+          "height": 1101
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/hero.mp4",
+          "poster": "http://localhost:3007/images/exterior.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 1024,
+          "height": 1101
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 557,
+          "height": 905
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 557,
+          "height": 823
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 557,
+          "height": 823
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 557,
+          "height": 823
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 557,
+          "height": 905
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 557,
+          "height": 823
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 478,
+          "height": 448
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 404,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 404,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 404,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 404,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 444,
+          "height": 972
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 378,
+          "height": 190
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/chef.mp4",
+          "poster": "http://localhost:3007/images/chef.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 378,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 444,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 444,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 444,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 444,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 444,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 444,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 432,
+          "height": 1158
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/experience.mp4",
+          "poster": "http://localhost:3007/images/dining.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 432,
+          "height": 1158
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 1024,
+          "height": 1101
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 1024,
+          "height": 698
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 1024,
+          "height": 5425
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 1024,
+          "height": 1252
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 1024,
+          "height": 1800
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 1024,
+          "height": 1166
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 1024,
+          "height": 2034
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 1024,
+          "height": 1017
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 1024,
+          "height": 1352
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 1280,
+      "height": 900,
+      "name": "desktop-1280"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "bodyHeight": 13810,
+      "resourceCount": 17,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 43.599999994039536
+        },
+        {
+          "name": "http://localhost:3007/videos/hero.mp4",
+          "transferSize": 1128675,
+          "decodedBodySize": 1128375,
+          "duration": 47.900000005960464
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        57,
+        57
+      ],
+      "averageFps": 57,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 1280,
+          "height": 1102
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/hero.mp4",
+          "poster": "http://localhost:3007/images/exterior.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 1280,
+          "height": 1102
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 713,
+          "height": 777
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 713,
+          "height": 777
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 713,
+          "height": 777
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 713,
+          "height": 777
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 713,
+          "height": 813
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 713,
+          "height": 777
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 618,
+          "height": 448
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 235,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 235,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 235,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 235,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 569,
+          "height": 948
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 446,
+          "height": 190
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/chef.mp4",
+          "poster": "http://localhost:3007/images/chef.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 446,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 374,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 374,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 374,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 374,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 374,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 374,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 554,
+          "height": 1110
+        },
+        {
+          "tag": "video",
+          "src": "http://localhost:3007/videos/experience.mp4",
+          "poster": "http://localhost:3007/images/dining.jpg",
+          "readyState": 4,
+          "paused": false,
+          "visible": true,
+          "width": 554,
+          "height": 1110
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 1280,
+          "height": 1102
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 1280,
+          "height": 666
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 1280,
+          "height": 4995
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 1280,
+          "height": 1040
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 1280,
+          "height": 1176
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 1280,
+          "height": 1142
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 1280,
+          "height": 1472
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 1280,
+          "height": 913
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 1280,
+          "height": 1304
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 1000,
+      "name": "desktop-1440"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyHeight": 13612,
+      "resourceCount": 16,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 24.69999998807907
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        59,
+        57
+      ],
+      "averageFps": 58,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 1440,
+          "height": 1164
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 811,
+          "height": 836
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 811,
+          "height": 836
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 811,
+          "height": 836
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 811,
+          "height": 836
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 811,
+          "height": 836
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 811,
+          "height": 836
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 706,
+          "height": 448
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 275,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 275,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 275,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 275,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 647,
+          "height": 812
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 446,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 427,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 427,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 427,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 427,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 427,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 427,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 630,
+          "height": 994
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 1440,
+          "height": 1164
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 1440,
+          "height": 546
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 1440,
+          "height": 5276
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 1440,
+          "height": 1008
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 1440,
+          "height": 1112
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 1440,
+          "height": 1006
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 1440,
+          "height": 1472
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 1440,
+          "height": 841
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 1440,
+          "height": 1188
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 1920,
+      "height": 1080,
+      "name": "desktop-1920"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "bodyHeight": 13336,
+      "resourceCount": 16,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 38.69999998807907
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        58,
+        58
+      ],
+      "averageFps": 58,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 1920,
+          "height": 1225
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 1075,
+          "height": 903
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 1075,
+          "height": 903
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 1075,
+          "height": 903
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 1075,
+          "height": 903
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 1075,
+          "height": 903
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 1075,
+          "height": 903
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 944,
+          "height": 448
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 858,
+          "height": 664
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 446,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 835,
+          "height": 866
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 1920,
+          "height": 1225
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 1920,
+          "height": 454
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 1920,
+          "height": 5631
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 1920,
+          "height": 912
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 1920,
+          "height": 980
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 1920,
+          "height": 858
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 1920,
+          "height": 1376
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 1920,
+          "height": 841
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 1920,
+          "height": 1060
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 2560,
+      "height": 1440,
+      "name": "desktop-2560"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "bodyHeight": 15150,
+      "resourceCount": 16,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 38.5
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        54,
+        57
+      ],
+      "averageFps": 55.5,
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 1075,
+          "height": 1205
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 1075,
+          "height": 1205
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 1075,
+          "height": 1205
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 1075,
+          "height": 1205
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 1075,
+          "height": 1205
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 1075,
+          "height": 1205
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 944,
+          "height": 448
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 858,
+          "height": 664
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 446,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 835,
+          "height": 866
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 2560,
+          "height": 454
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 2560,
+          "height": 7230
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 2560,
+          "height": 912
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 2560,
+          "height": 980
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 2560,
+          "height": 858
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 2560,
+          "height": 1376
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 2560,
+          "height": 841
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 2560,
+          "height": 1060
+        }
+      ],
+      "canvases": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 3840,
+      "height": 2160,
+      "name": "desktop-3840"
+    },
+    "consoleMessages": [],
+    "failedRequests": [],
+    "badResponses": [],
+    "initialMetrics": {
+      "url": "http://localhost:3007/",
+      "scrollWidth": 3840,
+      "clientWidth": 3840,
+      "bodyHeight": 19066,
+      "resourceCount": 16,
+      "resources": [
+        {
+          "name": "http://localhost:3007/images/exterior.jpg",
+          "transferSize": 654092,
+          "decodedBodySize": 653792,
+          "duration": 16.5
+        }
+      ]
+    },
+    "runtime": {
+      "fpsSamples": [
+        41,
+        46
+      ],
+      "averageFps": 43.5,
+      "scrollWidth": 3840,
+      "clientWidth": 3840,
+      "overflowX": false,
+      "media": [
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/exterior.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 1075,
+          "height": 1808
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 1075,
+          "height": 1808
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 1075,
+          "height": 1808
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 1075,
+          "height": 1808
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 1075,
+          "height": 1808
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 1075,
+          "height": 1808
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 944,
+          "height": 448
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dish.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1067,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 383,
+          "height": 288
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 858,
+          "height": 664
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/chef.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 2463,
+          "visible": true,
+          "width": 446,
+          "height": 190
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/table.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1200,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/wine.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 933,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dessert.jpg",
+          "complete": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 2100,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/fire.jpg",
+          "complete": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 1068,
+          "visible": true,
+          "width": 571,
+          "height": 400
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/doors.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "visible": true,
+          "width": 571,
+          "height": 560
+        },
+        {
+          "tag": "img",
+          "src": "http://localhost:3007/images/dining.jpg",
+          "complete": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1201,
+          "visible": true,
+          "width": 835,
+          "height": 866
+        }
+      ],
+      "sections": [
+        {
+          "index": 0,
+          "heading": "A Dining Experience Beyond Imagination",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "index": 1,
+          "heading": "Dinner presented as a private cinematic ritual.",
+          "width": 3840,
+          "height": 454
+        },
+        {
+          "index": 2,
+          "heading": "Every scroll enters another scene.",
+          "width": 3840,
+          "height": 10426
+        },
+        {
+          "index": 3,
+          "heading": "A dish that follows your presence.",
+          "width": 3840,
+          "height": 912
+        },
+        {
+          "index": 4,
+          "heading": "Courses with a trailer.",
+          "width": 3840,
+          "height": 980
+        },
+        {
+          "index": 5,
+          "heading": "Chef Aurelia Voss.",
+          "width": 3840,
+          "height": 858
+        },
+        {
+          "index": 6,
+          "heading": "Frames made for reels.",
+          "width": 3840,
+          "height": 1376
+        },
+        {
+          "index": 7,
+          "heading": "Let the concierge choose your evening.",
+          "width": 3840,
+          "height": 841
+        },
+        {
+          "index": 8,
+          "heading": "Your table awaits behind velvet.",
+          "width": 3840,
+          "height": 1060
+        }
+      ],
+      "canvases": []
+    }
+  }
+]
